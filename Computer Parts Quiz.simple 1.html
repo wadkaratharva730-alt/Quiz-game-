@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Computer Parts Quiz</title>
+  
+  <style>
+    body { font-family: 'popins', sans-serif; background: linear-gradient(to right,midnightblue,cyan) ; color: black; text-align: center; }
+    h1 { font-family:'orbitron',sans-serif;
+         color:  gold; }
+    h3 { font-family:'Montserrat',sans-serif;  
+         color: skyblue; }
+    .box { background: purple; max-width: 500px; margin: 20px auto; padding: 20px; border-radius: 10px }
+    label { line-height: 2; }
+    .yes, .no { display: none; }
+    .yes { color: green; }
+    .no { color: red; }
+    .right:checked ~ .yes { display: block; }
+    .wrong:checked ~ .no { display: block; }
+  </style>
+</head>
+<body>
+  <h1>Computer Parts Quiz</h1>
+<form >
+<table style="margin: auto; text-align: left;">
+ <tr>
+  <td>Name:</td>
+  <td><input type="text" name="username"></td>
+</tr>
+<tr>
+  <td>Email:</td>
+  <td><input type="text" name="email"></td>
+</tr>
+</table>
+       
+  <div class="box">
+    <h3 font-family:'Algerian';>1. I’m the brain of your computer. What am I?</h3>
+    <input type="radio" name="q1" id="q1a" class="wrong">
+    <label for="q1a">Monitor</label><br>
+    <input type="radio" name="q1" id="q1b" class="right">
+    <label for="q1b">CPU</label><br>
+    <input type="radio" name="q1" id="q1c" class="wrong">
+    <label for="q1c">RAM</label><br>
+    <p class="yes">Correct! It processes all instructions.</p>
+    <p class="no">Wrong. The answer is CPU.</p>
+  </div>
+
+  <div class="box">
+    <h3>2. I’m at your right hand, clicking away. What am I?</h3>
+    <input type="radio" name="q2" id="q2a" class="right">
+    <label for="q2a">Mouse</label><br>
+    <input type="radio" name="q2" id="q2b" class="wrong">
+    <label for="q2b">Webcam</label><br>
+    <input type="radio" name="q2" id="q2c" class="wrong">
+    <label for="q2c">Scanner</label><br>
+    <p class="yes">Correct! It lets you point and click.</p>
+    <p class="no">Wrong. The answer is Mouse.</p>
+  </div>
+
+  <div class="box">
+    <h3>3. I store your memories and never forget. What’s my name?</h3>
+    <input type="radio" name="q3" id="q3a" class="wrong">
+    <label for="q3a">Fan</label><br>
+    <input type="radio" name="q3" id="q3b" class="wrong">
+    <label for="q3b">Speaker</label><br>
+    <input type="radio" name="q3" id="q3c" class="right">
+    <label for="q3c">Hard drive</label><br>
+    <p class="yes">Correct! It saves your files for long-term use.</p>
+    <p class="no">Wrong. The answer is Hard drive.</p>
+  </div>
+
+  <div class="box">
+    <h3>4. I’ve got keys but no doors. Who am I?</h3>
+    <input type="radio" name="q4" id="q4a" class="wrong">
+    <label for="q4a">Printer</label><br>
+    <input type="radio" name="q4" id="q4b" class="right">
+    <label for="q4b">Keyboard</label><br>
+    <input type="radio" name="q4" id="q4c" class="wrong">
+    <label for="q4c">Mouse</label><br>
+    <p class="yes">Correct! It lets you type.</p>
+    <p class="no">Wrong. The answer is Keyboard.</p>
+  </div>
+
+  <div class="box">
+    <h3>5. I print digital dreams on paper. What’s my name?</h3>
+    <input type="radio" name="q5" id="q5a" class="right">
+    <label for="q5a">Printer</label><br>
+    <input type="radio" name="q5" id="q5b" class="wrong">
+    <label for="q5b">Monitor</label><br>
+    <input type="radio" name="q5" id="q5c" class="wrong">
+    <label for="q5c">Scanner</label><br>
+    <p class="yes">Correct! It makes paper copies.</p>
+    <p class="no">Wrong. The answer is Printer.</p>
+  </div>
+
+  <div class="box">
+    <h3>6. Without me, your computer naps forever. Who am I?</h3>
+    <input type="radio" name="q6" id="q6a" class="wrong">
+    <label for="q6a">CPU</label><br>
+    <input type="radio" name="q6" id="q6b" class="wrong">
+    <label for="q6b">Motherboard</label><br>
+    <input type="radio" name="q6" id="q6c" class="right">
+    <label for="q6c">Power supply</label><br>
+    <p class="yes">Correct! It gives power to every part.</p>
+    <p class="no">Wrong. The answer is Power supply.</p>
+ </div>
+<br>
+
+<input type="submit"
+       value="Submit">
+<input type="reset"
+       vlaue="Reset">
+</form>
+ 
+</body>
+</html>
