@@ -21,8 +21,7 @@ This project is a simple interactive quiz website based on computer hardware and
 3. The website will open in your browser.
 4. Start attempting the quiz.
 
-## Created By
-Atharva Wadkar & Amruta Chavan
+
 
 ## Project Type
 HTML Web Development Project
